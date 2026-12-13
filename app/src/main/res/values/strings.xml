@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cephe</string>
+
+    <string name="nav_consensus">Uzlaşı</string>
+    <string name="nav_compare">Karşılaştır</string>
+    <string name="nav_alerts">Uyarı</string>
+    <string name="nav_places">Konumlar</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="action_open_settings">Ayarları aç</string>
+    <string name="action_navigate_back">Geri</string>
+    <string name="action_retry">Tekrar dene</string>
+    <string name="action_refresh">Yenile</string>
+
+    <string name="home_title">Uzlaşı</string>
+    <string name="home_placeholder_subtitle">Hava modellerinin 10 günlük uzlaşı görünümü burada yer alacak.</string>
+    <string name="home_forecast_subtitle">10 günlük tahmin · %1$d model</string>
+    <string name="home_loading">Modellerden tahmin verileri alınıyor…</string>
+    <string name="home_error_title">Tahmin verileri alınamadı</string>
+    <string name="home_error_network">Bağlantı kurulamadı. İnternet erişiminizi kontrol edip tekrar deneyin.</string>
+    <string name="home_error_unknown">Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin.</string>
+    <string name="home_empty_data">Gösterilecek saatlik veri bulunamadı.</string>
+    <string name="home_chart_summary">%1$s için %2$d günlük %3$s grafiği. En düşük %4$.1f %5$s, en yüksek %6$.1f %5$s. Uzlaşı: %7$s. Aktif modeller: %8$s.</string>
+    <string name="home_selected_hour_prefix">Seçili saat:</string>
+    <string name="home_scrub_hint">Saatlik değerleri incelemek için grafikte dokunun veya sürükleyin.</string>
+
+    <string name="consensus_score_label">Uzlaşı skoru</string>
+    <string name="consensus_level_high">Yüksek</string>
+    <string name="consensus_level_medium">Orta</string>
+    <string name="consensus_level_low">Düşük</string>
+    <string name="consensus_unavailable">Hesaplanmadı</string>
+    <string name="consensus_unavailable_hint">Uzlaşı skoru için en az iki aktif model gerekir.</string>
+    <string name="consensus_score_format">%1$s · %%%2$d</string>
+    <string name="consensus_spread_summary">Modeller arası ort. sapma: ±%1$.1f %2$s · Taralı bant model aralığını gösterir.</string>
+
+    <string name="model_ecmwf_ifs">ECMWF IFS</string>
+    <string name="model_ecmwf_aifs">ECMWF AIFS</string>
+    <string name="model_gfs">GFS</string>
+    <string name="model_icon">ICON</string>
+
+    <string name="var_temperature">Sıcaklık</string>
+    <string name="var_precipitation">Yağış</string>
+    <string name="var_snowfall">Kar</string>
+    <string name="var_wind_speed">Rüzgâr</string>
+    <string name="var_wind_gusts">Hamle</string>
+    <string name="var_pressure">Basınç</string>
+
+    <string name="unit_celsius">°C</string>
+    <string name="unit_mm">mm</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_kmh">km/sa</string>
+    <string name="unit_hpa">hPa</string>
+    <string name="value_missing">—</string>
+
+    <string name="compare_title">Model Karşılaştırma</string>
+    <string name="compare_subtitle">%1$s · Model × zaman tablosu</string>
+    <string name="compare_placeholder_subtitle">Modellerin saatlik değer tablosu burada yer alacak.</string>
+    <string name="compare_step_1h">1 sa</string>
+    <string name="compare_step_3h">3 sa</string>
+    <string name="compare_model_column_header">Model</string>
+    <string name="compare_tap_cell_hint">Ham değeri görmek için tablodaki bir hücreye dokunun.</string>
+    <string name="compare_raw_detail_title">Ham model değeri</string>
+    <string name="compare_raw_value_missing">Bu saat için model verisi yok</string>
+    <string name="compare_cell_description">%1$s, %2$s, %3$s</string>
+    <string name="compare_legend_low">Düşük</string>
+    <string name="compare_legend_high">Yüksek</string>
+
+    <string name="alerts_title">Olay Uyarısı</string>
+    <string name="alerts_placeholder_subtitle">Belirlenen eşikleri aşan modeller burada gösterilecek.</string>
+
+    <string name="places_title">Konumlar</string>
+    <string name="places_subtitle">Konum seçin, arayın veya sıralamayı düzenleyin.</string>
+    <string name="places_search_hint">Şehir veya ilçe ara…</string>
+    <string name="places_search_clear">Aramayı temizle</string>
+    <string name="places_search_results_title">Arama sonuçları</string>
+    <string name="places_search_loading">Konum aranıyor…</string>
+    <string name="places_search_empty">Eşleşen konum bulunamadı.</string>
+    <string name="places_search_error">Konum araması başarısız oldu. Bağlantıyı kontrol edip tekrar deneyin.</string>
+    <string name="places_saved_title">Kayıtlı konumlar</string>
+    <string name="places_selected_badge">Seçili</string>
+    <string name="places_move_up">Yukarı taşı: %1$s</string>
+    <string name="places_move_down">Aşağı taşı: %1$s</string>
+    <string name="places_delete">Konumu sil: %1$s</string>
+    <string name="places_select_description">Konumu seç: %1$s</string>
+    <string name="places_add_description">Konum ekle ve seç: %1$s</string>
+    <string name="places_coords_format">%1$.2f, %2$.2f</string>
+    <string name="places_placeholder_subtitle">Kayıtlı konumlar ve arama burada yer alacak.</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_subtitle">Modeller, birimler ve tema tercihlerini yapılandırın.</string>
+    <string name="settings_section_models">Aktif Hava Modelleri</string>
+    <string name="settings_section_models_desc">Uzlaşı ve Karşılaştırma ekranlarında kullanılacak modeller. (En az 1 model aktif olmalıdır)</string>
+    <string name="settings_section_units">Ölçü Birimleri</string>
+    <string name="settings_temp_unit_label">Sıcaklık Birimi</string>
+    <string name="settings_wind_unit_label">Rüzgâr Hızı Birimi</string>
+    <string name="settings_section_theme">Görünüm Teması</string>
+    <string name="theme_system">Sistem Teması</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+
+    <string name="alerts_subtitle">Aktif konum için meterolojik uyarılar ve model belirsizlikleri.</string>
+    <string name="alerts_empty">Şu an için aktif bir hava uyarısı veya yüksek model belirsizliği bulunmuyor.</string>
+    <string name="alerts_category_all">Tüm Uyarılar</string>
+    <string name="alerts_category_extreme">Ekstrem Hava</string>
+    <string name="alerts_category_consensus">Model Sapması</string>
+    <string name="alerts_severity_high">Yüksek</string>
+    <string name="alerts_severity_medium">Orta</string>
+    <string name="alerts_severity_info">Bilgi</string>
+
+    <string name="stage_skeleton_note">İskelet hazır — sonraki aşamada veri bağlanacak.</string>
+</resources>

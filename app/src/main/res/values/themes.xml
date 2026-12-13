@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Cephe" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cephe_navy_bg</item>
+    </style>
+
+    <color name="cephe_navy_bg">#0A111D</color>
+</resources>
